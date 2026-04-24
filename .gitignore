@@ -1,0 +1,71 @@
+# Environment Variables - NEVER UPLOAD THESE
+.env
+.env.local
+.env.*.local
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual Environment (the venv folder)
+venv/
+ENV/
+env/
+.venv
+
+# Python Garbage
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Streamlit Secrets
+.streamlit/
+.streamlit/secrets.toml
+
+# Code Editors (VS Code, PyCharm, etc)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Log files
+*.log
+logs/
+
+# Cache folders
+.cache/
+*.cache
+
+# Audio files
+*.mp3
+*.wav
+*.ogg
+audio_output/
+
+# Temp files
+temp/
+tmp/
+*.tmp
